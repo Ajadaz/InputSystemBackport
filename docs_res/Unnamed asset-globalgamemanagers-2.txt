@@ -1,0 +1,255 @@
+0 PlayerSettings Base
+ 0 GUID productGUID
+  0 unsigned int data[0] = 1388204211
+  0 unsigned int data[1] = 1162624996
+  0 unsigned int data[2] = 1026406845
+  0 unsigned int data[3] = 3344835234
+ 0 bool AndroidProfiler = false
+ 0 bool AndroidFilterTouchesWhenObscured = false
+ 1 bool AndroidEnableSustainedPerformanceMode = false
+ 0 int defaultScreenOrientation = 4
+ 0 int targetDevice = 2
+ 1 bool useOnDemandResources = false
+ 1 int accelerometerFrequency = 0
+ 1 string companyName = "Team Cherry"
+ 1 string productName = "Hollow Knight"
+ 0 PPtr<Texture2D> defaultCursor
+  0 int m_FileID = 1
+  0 SInt64 m_PathID = 4
+ 0 Vector2f cursorHotspot
+  0 float x = 0
+  0 float y = 0
+ 0 ColorRGBA m_SplashScreenBackgroundColor
+  0 float r = 0
+  0 float g = 0
+  0 float b = 0
+  0 float a = 1
+ 0 bool m_ShowUnitySplashScreen = false
+ 1 bool m_ShowUnitySplashLogo = true
+ 0 float m_SplashScreenOverlayOpacity = 1
+ 0 int m_SplashScreenAnimation = 0
+ 0 int m_SplashScreenLogoStyle = 1
+ 1 int m_SplashScreenDrawMode = 0
+ 0 float m_SplashScreenBackgroundAnimationZoom = 1
+ 0 float m_SplashScreenLogoAnimationZoom = 1
+ 0 float m_SplashScreenBackgroundLandscapeAspect = 1
+ 0 float m_SplashScreenBackgroundPortraitAspect = 1
+ 0 Rectf m_SplashScreenBackgroundLandscapeUvs
+  0 float x = 0
+  0 float y = 0
+  0 float width = 1
+  0 float height = 1
+ 0 Rectf m_SplashScreenBackgroundPortraitUvs
+  0 float x = 0
+  0 float y = 0
+  0 float width = 1
+  0 float height = 1
+ 0 vector m_SplashScreenLogos
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 PPtr<Texture2D> m_SplashScreenBackgroundLandscape
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 0 PPtr<Texture2D> m_SplashScreenBackgroundPortrait
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 0 PPtr<Sprite> m_UnitySplashLogo
+  0 int m_FileID = 1
+  0 SInt64 m_PathID = 3476
+ 1 PPtr<Texture2D> m_VirtualRealitySplashScreen
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 0 PPtr<Texture2D> m_HolographicTrackingLossScreen
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 0 int defaultScreenWidth = 1024
+ 0 int defaultScreenHeight = 768
+ 0 int defaultScreenWidthWeb = 960
+ 0 int defaultScreenHeightWeb = 600
+ 0 int m_StereoRenderingPath = 0
+ 0 int m_ActiveColorSpace = 0
+ 0 int unsupportedMSAAFallback = 0
+ 0 int m_SpriteBatchMaxVertexCount = 65535
+ 0 int m_SpriteBatchVertexThreshold = 300
+ 0 bool m_MTRendering = true
+ 0 bool mobileMTRenderingBaked = false
+ 1 Hash128 AID
+  0 UInt8 bytes[0] = 193
+  0 UInt8 bytes[1] = 121
+  0 UInt8 bytes[2] = 42
+  0 UInt8 bytes[3] = 144
+  0 UInt8 bytes[4] = 209
+  0 UInt8 bytes[5] = 39
+  0 UInt8 bytes[6] = 3
+  0 UInt8 bytes[7] = 184
+  0 UInt8 bytes[8] = 109
+  0 UInt8 bytes[9] = 175
+  0 UInt8 bytes[10] = 164
+  0 UInt8 bytes[11] = 159
+  0 UInt8 bytes[12] = 19
+  0 UInt8 bytes[13] = 200
+  0 UInt8 bytes[14] = 128
+  0 UInt8 bytes[15] = 125
+ 0 int playerMinOpenGLESVersion = 0
+ 1 bool mipStripping = false
+ 0 int numberOfMipsStripped = 0
+ 0 map numberOfMipsStrippedPerMipmapLimitGroup
+  0 Array Array (0 items)
+   0 int size = 0
+ 0 vector m_StackTraceTypes
+  1 Array Array (6 items)
+   0 int size = 6
+   [0]
+    0 int data = 1
+   [1]
+    0 int data = 0
+   [2]
+    0 int data = 0
+   [3]
+    0 int data = 1
+   [4]
+    0 int data = 1
+   [5]
+    0 int data = 1
+ 0 int iosShowActivityIndicatorOnLoading = -1
+ 0 int androidShowActivityIndicatorOnLoading = -1
+ 0 bool iosUseCustomAppBackgroundBehavior = false
+ 0 bool allowedAutorotateToPortrait = true
+ 0 bool allowedAutorotateToPortraitUpsideDown = true
+ 0 bool allowedAutorotateToLandscapeRight = true
+ 0 bool allowedAutorotateToLandscapeLeft = true
+ 0 bool useOSAutorotation = true
+ 0 bool use32BitDisplayBuffer = true
+ 0 bool preserveFramebufferAlpha = false
+ 0 bool disableDepthAndStencilBuffers = false
+ 0 bool androidStartInFullscreen = true
+ 0 bool androidRenderOutsideSafeArea = true
+ 1 bool androidUseSwappy = false
+ 0 int androidDisplayOptions = 1
+ 1 int androidBlitType = 0
+ 1 bool androidResizeableActivity = false
+ 0 int androidDefaultWindowWidth = 1920
+ 0 int androidDefaultWindowHeight = 1080
+ 0 int androidMinimumWindowWidth = 400
+ 0 int androidMinimumWindowHeight = 300
+ 0 int androidFullscreenMode = 1
+ 0 int androidAutoRotationBehavior = 1
+ 1 bool androidPredictiveBackSupport = false
+ 0 int androidApplicationEntry = 1
+ 0 bool defaultIsNativeResolution = true
+ 0 bool macRetinaSupport = true
+ 0 bool runInBackground = true
+ 0 bool muteOtherAudioSources = false
+ 0 bool Prepare IOS For Recording = false
+ 1 bool Force IOS Speakers When Recording = false
+ 0 int audioSpatialExperience = 0
+ 0 int deferSystemGesturesMode = 0
+ 0 bool hideHomeButton = false
+ 0 bool submitAnalytics = true
+ 0 bool usePlayerLog = true
+ 0 bool dedicatedServerOptimizations = false
+ 0 bool bakeCollisionMeshes = false
+ 0 bool forceSingleInstance = true
+ 0 bool useFlipModelSwapchain = true
+ 0 bool resizableWindow = true
+ 1 bool useMacAppStoreValidation = false
+ 1 string macAppStoreCategory = "public.app-category.games"
+ 1 bool gpuSkinning = false
+ 0 int meshDeformation = 0
+ 0 bool xboxPIXTextureCapture = false
+ 0 bool xboxEnableAvatar = false
+ 0 bool xboxEnableKinect = false
+ 0 bool xboxEnableKinectAutoTracking = false
+ 0 bool xboxEnableFitness = false
+ 0 bool visibleInBackground = true
+ 1 bool allowFullscreenSwitch = true
+ 1 int fullscreenMode = 1
+ 0 unsigned int xboxSpeechDB = 0
+ 1 bool xboxEnableHeadOrientation = false
+ 1 bool xboxEnableGuest = false
+ 1 bool xboxEnablePIXSampling = false
+ 1 bool metalFramebufferOnly = false
+ 0 int xboxOneResolution = 0
+ 0 int xboxOneSResolution = 0
+ 0 int xboxOneXResolution = 3
+ 0 int xboxOneMonoLoggingLevel = 0
+ 0 int xboxOneLoggingLevel = 1
+ 1 bool xboxOneDisableEsram = false
+ 1 bool xboxOneEnableTypeOptimization = false
+ 0 unsigned int xboxOnePresentImmediateThreshold = 0
+ 0 int switchQueueCommandMemory = 1048576
+ 0 int switchQueueControlMemory = 16384
+ 0 int switchQueueComputeMemory = 262144
+ 0 int switchNVNShaderPoolsGranularity = 33554432
+ 0 int switchNVNDefaultPoolsGranularity = 16777216
+ 0 int switchNVNOtherPoolsGranularity = 16777216
+ 0 int switchGpuScratchPoolGranularity = 2097152
+ 1 bool switchAllowGpuScratchShrinking = false
+ 0 int switchNVNMaxPublicTextureIDCount = 0
+ 0 int switchNVNMaxPublicSamplerIDCount = 0
+ 0 int switchMaxWorkerMultiple = 8
+ 1 int switchNVNGraphicsFirmwareMemory = 32
+ 0 unsigned int vulkanNumSwapchainBuffers = 3
+ 0 bool vulkanEnableSetSRGBWrite = false
+ 0 bool vulkanEnablePreTransform = false
+ 0 bool vulkanEnableLateAcquireNextImage = false
+ 1 bool vulkanEnableCommandBufferRecycling = true
+ 1 bool loadStoreDebugModeEnabled = false
+ 1 PPtr<Texture2D> invalidatedPatternTexture
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 1 string visionOSBundleVersion = "1.0"
+ 1 string tvOSBundleVersion = "1.0"
+ 1 string bundleVersion = "1.5.12459"
+ 0 vector preloadedAssets
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 int metroInputSource = 0
+ 1 bool wsaTransparentSwapchain = false
+ 0 bool m_HolographicPauseOnTrackingLoss = true
+ 0 bool xboxOneDisableKinectGpuReservation = true
+ 1 bool xboxOneEnable7thCore = false
+ 1 VRSettings vrSettings
+  1 bool enable360StereoCapture = false
+ 1 bool isWsaHolographicRemotingEnabled = false
+ 0 bool enableFrameTimingStats = false
+ 1 bool enableOpenGLProfilerGPURecorders = true
+ 1 bool allowHDRDisplaySupport = false
+ 1 bool useHDRDisplay = false
+ 0 int hdrBitDepth = 0
+ 0 vector m_ColorGamuts
+  1 Array Array (1 items)
+   0 int size = 1
+   [0]
+    0 int data = 0
+ 0 int targetPixelDensity = 30
+ 0 int resolutionScalingMode = 0
+ 1 bool resetResolutionOnWindowResize = false
+ 0 int androidSupportedAspectRatio = 1
+ 0 float androidMaxAspectRatio = 2.1
+ 1 float androidMinAspectRatio = 1
+ 0 int activeInputHandler = 2
+ 0 int windowsGamepadBackendHint = 0
+ 1 string cloudProjectId = ""
+ 0 int framebufferDepthMemorylessMode = 0
+ 0 vector qualitySettingsNames
+  1 Array Array (1 items)
+   0 int size = 1
+   [0]
+    1 string data = "High (Default)"
+ 1 string projectName = ""
+ 1 string organizationId = ""
+ 0 bool cloudEnabled = false
+ 1 bool legacyClampBlendShapeWeights = true
+ 0 PPtr<Texture2D> hmiLoadingImage
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 0 bool platformRequiresReadableAssets = false
+ 1 bool virtualTexturingSupportEnabled = false
+ 0 int insecureHttpOption = 0
+ 0 vector androidVulkanDenyFilterList
+  1 Array Array (0 items)
+   0 int size = 0
+ 0 vector androidVulkanAllowFilterList
+  1 Array Array (0 items)
+   0 int size = 0

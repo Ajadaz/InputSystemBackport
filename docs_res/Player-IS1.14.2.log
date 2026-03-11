@@ -1,0 +1,164 @@
+Mono path[0] = 'D:/Games/Steam/steamapps/common/Hollow Knight/hollow_knight_Data/Managed'
+Mono config path = 'D:/Games/Steam/steamapps/common/Hollow Knight/MonoBleedingEdge/etc'
+Initialize engine version: 2020.2.2f1 (068178b99f32)
+[Subsystems] Discovering subsystems at path D:/Games/Steam/steamapps/common/Hollow Knight/hollow_knight_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2487)
+    Vendor:   
+    VRAM:     12110 MB
+    Driver:   32.0.15.8129
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.113 seconds
+OnLevelWasLoaded was found on GameMap
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+
+OnLevelWasLoaded was found on PlayMakerUnity2d
+This message has been deprecated and will be removed in a later version of Unity.
+Add a delegate to SceneManager.sceneLoaded instead to get notifications after scene loading has completed
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+New input system (experimental) initialized
+<RI> Input initialized.
+<RI> Initialized touch support.
+The class named 'ConfigManager' is abstract. The script class can't be abstract!
+
+UnloadTime: 0.792800 ms
+Graphics tier changed to High
+
+Steam initializing
+
+Steam logged in as Ajadaz
+
+Selected online subsystem SteamOnlineSubsystem
+
+Discovered supported languages: DE, EN, ES, FR, IT, JA, KO, PT, RU, ZH
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded saved language code 'EN'
+
+Restored language code 'EN'
+
+GameVersionData must be instantiated using the ScriptableObject.CreateInstance method instead of new GameVersionData.
+
+
+Unloading 362 unused Assets to reduce memory usage. Loaded Objects now: 3825.
+Total: 1.815400 ms (FindLiveObjects: 0.144800 ms CreateObjectMapping: 0.124500 ms MarkObjects: 1.446400 ms  DeleteObjects: 0.099300 ms)
+
+Steam stats received.
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.243600 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+
+Creating Mod Logger
+
+Fallback handler could not load library D:/Games/Steam/steamapps/common/Hollow Knight/hollow_knight_Data/Mono/data-00000220A542D740.dll
+Coroutine couldn't be started because the the game object 'OptionsMenuScreen' is inactive!
+
+Performing automatic level start.
+
+Game controller set to None.
+
+Could not create a device for 'Virtual Multitouch Device (Win32)' (exception: System.MissingMethodException: string[] string.Split(char,System.StringSplitOptions)
+  at UnityEngine.InputSystem.Layouts.InputControlLayout.MergeLayout (UnityEngine.InputSystem.Layouts.InputControlLayout other) [0x00124] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryLoadLayout (UnityEngine.InputSystem.Utilities.InternedString name, System.Collections.Generic.Dictionary`2[TKey,TValue] table) [0x00082] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Cache.FindOrLoadLayout (System.String name, System.Boolean throwIfNotFound) [0x0001b] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputDeviceBuilder.FindOrLoadLayout (System.String name) [0x00005] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputDeviceBuilder.InstantiateLayout (UnityEngine.InputSystem.Utilities.InternedString layout, UnityEngine.InputSystem.Utilities.InternedString variants, UnityEngine.InputSystem.Utilities.InternedString name, UnityEngine.InputSystem.InputControl parent) [0x00006] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputDeviceBuilder.Setup (UnityEngine.InputSystem.Utilities.InternedString layout, UnityEngine.InputSystem.Utilities.InternedString variants, UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x0000b] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputDevice.Build[TDevice] (System.String layoutName, System.String layoutVariants, UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription, System.Boolean noPrecompiledLayouts) [0x00087] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Utilities.InternedString layout, System.Int32 deviceId, System.String deviceName, UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags, UnityEngine.InputSystem.Utilities.InternedString variants) [0x0001a] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x0004e] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Logitech G403 Prodigy Gaming Mouse (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Logitech G403 Prodigy Gaming Mouse (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Logitech G403 Prodigy Gaming Mouse (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Logitech G403 Prodigy Gaming Mouse (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Corsair Corsair Gaming K70 LUX Keyboard  (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Corsair Corsair Gaming K70 LUX Keyboard  (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'BLUE MI Blue  (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Corsair Corsair Gaming K70 LUX Keyboard  (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'DJP Inc. Virtual Multitouch Device (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'DJP Inc. Virtual Multitouch Device (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+Could not create a device for 'Corsair Corsair Gaming K70 LUX Keyboard  (HID)' (exception: System.MissingMethodException: bool string.Contains(string,System.StringComparison)
+  at UnityEngine.InputSystem.Layouts.InputDeviceMatcher.MatchPercentage (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00108] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.Layouts.InputControlLayout+Collection.TryFindMatchingLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription deviceDescription) [0x00031] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.TryFindMatchingControlLayout (UnityEngine.InputSystem.Layouts.InputDeviceDescription& deviceDescription, System.Int32 deviceId) [0x0000c] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.AddDevice (UnityEngine.InputSystem.Layouts.InputDeviceDescription description, System.Boolean throwIfNoLayoutFound, System.String deviceName, System.Int32 deviceId, UnityEngine.InputSystem.InputDevice+DeviceFlags deviceFlags) [0x00000] in <64686cd7a2664e7b84d4d20e27883bdb>:0 
+  at UnityEngine.InputSystem.InputManager.OnNativeDeviceDiscovered (System.Int32 deviceId, System.String deviceDescriptor) [0x000c9] in <64686cd7a2664e7b84d4d20e27883bdb>:0 )
+
+
+Unloading 30 unused Assets to reduce memory usage. Loaded Objects now: 46378.
+Total: 127.152400 ms (FindLiveObjects: 2.177600 ms CreateObjectMapping: 1.252500 ms MarkObjects: 123.616700 ms  DeleteObjects: 0.105100 ms)
+
+Setting up 3 worker threads for Enlighten.
+  Thread -> id: 7b94 -> priority: 1 
+  Thread -> id: 4950 -> priority: 1 
+  Thread -> id: 7bd4 -> priority: 1 
+Shutting down Steam API.
+
