@@ -38,7 +38,7 @@ That seemed a bit weird, but the top values like `companyName` and `productName`
 ```c
 GenerateTypeTreeTransfer::Transfer<int>(arg2, arg1 + 1128, "activeInputHandler", 0);
 ```
-Insted of the 2 bools to toggle between the different Input Systems, they now had a single `activeInputHandler` `int` which seemed to be more sane to me. Analysis of the way the value was used made it clear that 0 meant to use the old Input System, 1 - the new one, 2 - both. While searching around, I also found the function `InitializeNewInputSystem()`, which had a call like this:
+Instead of the 2 bools to toggle between the different Input Systems, they now had a single `activeInputHandler` `int` which seemed to be more sane to me. Analysis of the way the value was used made it clear that 0 meant to use the old Input System, 1 - the new one, 2 - both. While searching around, I also found the function `InitializeNewInputSystem()`, which had a call like this:
 ```c
 printf_console("Input System module state changed to: %s.\n", "Initialized");
 ```
