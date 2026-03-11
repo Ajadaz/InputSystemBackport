@@ -74,6 +74,12 @@ symchk /s srv*c:\Symbols*http://symbolserver.unity3d.com/ UnityPlayer.dll
 
 In order to make https://github.com/nesrak1/UABEA work for newer games, replace `classdata.tpk` with one from https://github.com/AssetRipper/Tpk.
 
+### Unity game log location
+
+- Windows `%USERPROFILE%\AppData\LocalLow\CompanyName\ProductName\Player.log`
+- MacOS `~/Library/Logs/Company Name/Product Name/Player.log`
+- Linux `~/.config/unity3d/CompanyName/ProductName/Player.log`
+
 ## Useful links
 
 A collection of useful links, mostly referenced in the development story. Non labeled links used specifically so part of the URL can be searched in a rendered view.
